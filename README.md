@@ -1,5 +1,7 @@
 # 稳定好用的美国住宅 IP 推荐：RESIP.NET 使用体验（TikTok / 跨境电商 / Claude 解锁）
 
+**简体中文** | [English](README_EN.md)
+
 > 一个 IP 专属于你，像真实居民一样浏览互联网。
 
 ![RESIP.NET 美国住宅 IP 网络](images/hero.png)
