@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    width: 1200px;
+    font-family: "Microsoft YaHei", "PingFang SC", sans-serif;
+    background: #ffffff;
+    padding: 48px 56px;
+  }
+  .header { text-align: center; margin-bottom: 36px; }
+  .header h1 { font-size: 34px; color: #0f172a; letter-spacing: 1px; }
+  .header p { font-size: 16px; color: #64748b; margin-top: 10px; }
+  .cols { display: flex; gap: 24px; }
+  .col {
+    flex: 1; border-radius: 16px; padding: 28px 26px;
+    border: 2px solid #e2e8f0; background: #f8fafc;
+  }
+  .col.good  { border-color: #10b981; background: #ecfdf5; }
+  .col.mid   { border-color: #f59e0b; background: #fffbeb; }
+  .col.bad   { border-color: #ef4444; background: #fef2f2; }
+  .tag {
+    display: inline-block; font-size: 13px; font-weight: 700; color: #fff;
+    border-radius: 999px; padding: 4px 14px; margin-bottom: 14px;
+  }
+  .good .tag { background: #10b981; }
+  .mid  .tag { background: #f59e0b; }
+  .bad  .tag { background: #ef4444; }
+  .col h2 { font-size: 22px; color: #0f172a; margin-bottom: 4px; }
+  .col .sub { font-size: 13px; color: #64748b; margin-bottom: 18px; }
+  .asn {
+    background: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px;
+    padding: 10px 14px; margin-bottom: 8px; font-size: 14px; color: #334155;
+  }
+  .asn b { color: #0f172a; }
+  .feats { margin-top: 16px; }
+  .feats div { font-size: 14px; color: #475569; padding: 5px 0; }
+  .feats div::before { content: "• "; font-weight: 700; }
+  .good .feats div::before { color: #10b981; }
+  .mid  .feats div::before { color: #f59e0b; }
+  .bad  .feats div::before { color: #ef4444; }
+  .footer { text-align: center; margin-top: 30px; font-size: 13px; color: #94a3b8; }
+</style>
+</head>
+<body>
+  <div class="header">
+    <h1>3 档 IP 质量，一次看清</h1>
+    <p>从真实住宅到机房伪装，ASN 质量差一个数量级，别再花冤枉钱</p>
+  </div>
+  <div class="cols">
+    <div class="col good">
+      <span class="tag">推荐 · RESIP</span>
+      <h2>真实住宅 IP</h2>
+      <div class="sub">真实家庭宽带 · 信誉高 · 风控友好</div>
+      <div class="asn"><b>AS7922</b> — Comcast 有线宽带</div>
+      <div class="asn"><b>AS7018</b> — AT&amp;T 光纤 / DSL</div>
+      <div class="asn"><b>AS6079</b> — RCN 区域光纤</div>
+      <div class="feats">
+        <div>ISP 类型（Cable / DSL / Fiber）</div>
+        <div>IP 行为接近普通居民用户</div>
+        <div>很少被标记为代理或机房</div>
+      </div>
+    </div>
+    <div class="col mid">
+      <span class="tag">包装型 / 混合型</span>
+      <h2>伪住宅 IP</h2>
+      <div class="sub">机房或骨干网被"洗成住宅"</div>
+      <div class="asn"><b>AS2914</b> — NTT 骨干网</div>
+      <div class="asn"><b>AS3257</b> — GTT 骨干网</div>
+      <div class="asn"><b>AS3356</b> — Lumen (Level 3)</div>
+      <div class="feats">
+        <div>WHOIS 显示 backbone / transit</div>
+        <div>IP 行为更像服务器</div>
+        <div>部分平台直接判 proxy / hosting</div>
+      </div>
+    </div>
+    <div class="col bad">
+      <span class="tag">高风险</span>
+      <h2>共享机场 IP</h2>
+      <div class="sub">大量用户共用 · 黑名单率极高</div>
+      <div class="asn"><b>AS16276</b> — OVH 云服务商</div>
+      <div class="asn"><b>AS9009</b> — M247 数据中心</div>
+      <div class="asn"><b>AS24940</b> — Hetzner 云主机</div>
+      <div class="feats">
+        <div>同一 IP 成百上千用户共用</div>
+        <div>被支付 / 社媒平台重点风控</div>
+        <div>极易触发验证码 / 封号</div>
+      </div>
+    </div>
+  </div>
+  <div class="footer">数据来源：RESIP.NET 官网 · ASN 类型公开可查</div>
+</body>
+</html>

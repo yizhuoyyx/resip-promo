@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    width: 1200px;
+    font-family: "Microsoft YaHei", "PingFang SC", sans-serif;
+    background: #ffffff;
+    padding: 48px 56px;
+  }
+  .header { text-align: center; margin-bottom: 40px; }
+  .header h1 { font-size: 34px; color: #0f172a; letter-spacing: 1px; }
+  .header p { font-size: 16px; color: #64748b; margin-top: 10px; }
+  .flow { display: flex; align-items: stretch; gap: 0; }
+  .step {
+    flex: 1; background: #f0f9ff; border: 2px solid #bae6fd; border-radius: 16px;
+    padding: 26px 20px; text-align: center; position: relative;
+  }
+  .arrow {
+    display: flex; align-items: center; justify-content: center;
+    width: 44px; font-size: 26px; color: #38bdf8; font-weight: 700; flex-shrink: 0;
+  }
+  .num {
+    width: 40px; height: 40px; line-height: 40px; border-radius: 50%;
+    background: #0ea5e9; color: #fff; font-size: 19px; font-weight: 700;
+    margin: 0 auto 14px;
+  }
+  .step h3 { font-size: 18px; color: #0f172a; margin-bottom: 8px; }
+  .step p { font-size: 13.5px; color: #475569; line-height: 1.6; }
+  .clients { margin-top: 36px; text-align: center; }
+  .clients .label { font-size: 14px; color: #64748b; margin-bottom: 14px; }
+  .chip {
+    display: inline-block; background: #f1f5f9; border: 1px solid #cbd5e1;
+    border-radius: 999px; padding: 8px 20px; margin: 0 6px;
+    font-size: 14px; font-weight: 600; color: #334155;
+  }
+  .chip.hot { background: #0ea5e9; border-color: #0ea5e9; color: #fff; }
+</style>
+</head>
+<body>
+  <div class="header">
+    <h1>Clash 用户 3 分钟上手</h1>
+    <p>控制台提供 Clash 直连交付，复制订阅一键导入，拿到固定美国住宅 IP 出口</p>
+  </div>
+  <div class="flow">
+    <div class="step">
+      <div class="num">1</div>
+      <h3>邮箱注册</h3>
+      <p>免费注册账户<br>一分钟完成验证</p>
+    </div>
+    <div class="arrow">→</div>
+    <div class="step">
+      <div class="num">2</div>
+      <h3>选择套餐</h3>
+      <p>按需选国家 / ISP / 流量<br>支付宝或 USDT 付款</p>
+    </div>
+    <div class="arrow">→</div>
+    <div class="step">
+      <div class="num">3</div>
+      <h3>复制 Clash 订阅</h3>
+      <p>控制台「Clash 直连交付」<br>一键复制订阅链接</p>
+    </div>
+    <div class="arrow">→</div>
+    <div class="step">
+      <div class="num">4</div>
+      <h3>导入即用</h3>
+      <p>Clash Verge 导入订阅<br>获得独享静态住宅 IP</p>
+    </div>
+  </div>
+  <div class="clients">
+    <div class="label">兼容主流客户端</div>
+    <span class="chip hot">Clash</span>
+    <span class="chip hot">Clash Verge (rev)</span>
+    <span class="chip hot">Mihomo</span>
+    <span class="chip">Shadowrocket 小火箭</span>
+    <span class="chip">V2ray</span>
+    <span class="chip">HTTP / SOCKS5 原生</span>
+  </div>
+</body>
+</html>

@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    width: 1200px;
+    font-family: "Microsoft YaHei", "PingFang SC", sans-serif;
+    background: #ffffff;
+    padding: 48px 56px;
+  }
+  .header { text-align: center; margin-bottom: 36px; }
+  .header h1 { font-size: 34px; color: #0f172a; letter-spacing: 1px; }
+  .header p { font-size: 16px; color: #64748b; margin-top: 10px; }
+  .cards { display: flex; gap: 24px; align-items: stretch; }
+  .card {
+    flex: 1; border-radius: 18px; padding: 30px 28px;
+    border: 2px solid #e2e8f0; background: #f8fafc; position: relative;
+  }
+  .card.hot {
+    border-color: #0ea5e9; background: #f0f9ff;
+    box-shadow: 0 12px 32px rgba(14,165,233,.15);
+  }
+  .ribbon {
+    position: absolute; top: -14px; left: 50%; transform: translateX(-50%);
+    background: #0ea5e9; color: #fff; font-size: 13px; font-weight: 700;
+    border-radius: 999px; padding: 5px 18px; white-space: nowrap;
+  }
+  .card h2 { font-size: 21px; color: #0f172a; }
+  .card .role { font-size: 13px; color: #64748b; margin: 4px 0 18px; }
+  .price { margin-bottom: 18px; }
+  .price .amount { font-size: 40px; font-weight: 800; color: #0f172a; }
+  .price .unit { font-size: 15px; color: #64748b; }
+  .row {
+    display: flex; justify-content: space-between; font-size: 14px;
+    padding: 8px 0; border-top: 1px dashed #e2e8f0; color: #475569;
+  }
+  .row b { color: #0f172a; font-weight: 600; }
+  .fit { margin-top: 16px; font-size: 13px; color: #0369a1; background: #e0f2fe;
+         border-radius: 8px; padding: 8px 12px; }
+  .card:not(.hot) .fit { color: #475569; background: #e2e8f0; }
+  .footer { text-align: center; margin-top: 30px; font-size: 14px; color: #64748b; }
+  .footer b { color: #0ea5e9; }
+</style>
+</head>
+<body>
+  <div class="header">
+    <h1>三档套餐，简单透明</h1>
+    <p>独享静态住宅 IP · 从日常轻度使用到旗舰业务全覆盖</p>
+  </div>
+  <div class="cards">
+    <div class="card">
+      <h2>Pro 基础版</h2>
+      <div class="role">入门独享静态住宅 IP</div>
+      <div class="price"><span class="amount">$3.9</span><span class="unit"> / 月起</span></div>
+      <div class="row"><span>带宽</span><b>100M</b></div>
+      <div class="row"><span>线路</span><b>联通 9929</b></div>
+      <div class="row"><span>默认流量</span><b>50G / 月</b></div>
+      <div class="row"><span>折扣</span><b>年付省 40%</b></div>
+      <div class="fit">适合：新手测试 / 轻度使用 / 初期业务</div>
+    </div>
+    <div class="card hot">
+      <div class="ribbon">最受欢迎</div>
+      <h2>Max 生产力</h2>
+      <div class="role">优质独享静态住宅 IP</div>
+      <div class="price"><span class="amount">$7.9</span><span class="unit"> / 月起</span></div>
+      <div class="row"><span>带宽</span><b>500M</b></div>
+      <div class="row"><span>线路</span><b>CMIN2 &amp; 9929 高端</b></div>
+      <div class="row"><span>默认流量</span><b>100G / 月</b></div>
+      <div class="row"><span>折扣</span><b>季付省 15% / 年付省 30%</b></div>
+      <div class="fit">适合：养号 / AI 工具 / 社媒运营</div>
+    </div>
+    <div class="card">
+      <h2>Ultra 旗舰版</h2>
+      <div class="role">旗舰级独享静态住宅 IP</div>
+      <div class="price"><span class="amount">$12.9</span><span class="unit"> / 月起</span></div>
+      <div class="row"><span>带宽</span><b>1000M</b></div>
+      <div class="row"><span>线路</span><b>CN2GIA &amp; CMIN2 &amp; 9929</b></div>
+      <div class="row"><span>默认流量</span><b>200G / 月</b></div>
+      <div class="row"><span>折扣</span><b>季付省 15% / 半年付省 20%</b></div>
+      <div class="fit">适合：TikTok / 跨境电商 / AI 重度业务</div>
+    </div>
+  </div>
+  <div class="footer">支持 <b>支付宝</b> / <b>USDT</b> 付款 · 可按国家、ISP 运营商、流量包自由组合</div>
+</body>
+</html>
