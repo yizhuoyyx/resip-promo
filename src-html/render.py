@@ -4,8 +4,9 @@ import sys
 from pathlib import Path
 from playwright.sync_api import sync_playwright
 
-SRC = Path(r"D:\NewPortfolio\CodeTest\resip-promo\src-html")
-OUT = Path(r"D:\NewPortfolio\CodeTest\resip-promo\images")
+ROOT = Path(__file__).resolve().parent.parent
+SRC = ROOT / "src-html"
+OUT = ROOT / "images"
 
 TARGETS = [
     ("ip-quality.html", "ip-quality.png"),
@@ -15,6 +16,11 @@ TARGETS = [
 
 
 def main() -> int:
+    if not SRC.is_dir():
+        print(f"source dir not found: {SRC}", file=sys.stderr)
+        return 1
+    OUT.mkdir(parents=True, exist_ok=True)
+
     with sync_playwright() as p:
         browser = None
         for channel in ("chrome", "msedge"):
@@ -25,7 +31,10 @@ def main() -> int:
             except Exception as e:
                 print(f"channel {channel} unavailable: {e}")
         if browser is None:
-            print("no system browser found", file=sys.stderr)
+            print(
+                "no system browser found; run `playwright install chromium` first",
+                file=sys.stderr,
+            )
             return 1
 
         page = browser.new_page(viewport={"width": 1200, "height": 300}, device_scale_factor=2)

@@ -1,10 +1,28 @@
-# RESIP.NET Review: Dedicated US Residential IPs That Actually Work (TikTok / E-Commerce / Claude & ChatGPT)
+# RESIP.NET Review: Dedicated US Residential IPs That Actually Work
+
+**TikTok / E-Commerce / Claude & ChatGPT Unblocking**
 
 [简体中文](README.md) | **English**
 
 > One IP, exclusively yours. Browse the internet like a real US resident.
 
 ![RESIP.NET US residential IP network](images/hero.png)
+
+---
+
+## Contents
+
+- [Why I Wrote This](#why-i-wrote-this)
+- [What is RESIP.NET](#what-is-resipnet)
+- [Why RESIP](#why-resip)
+- [Pricing](#pricing)
+- [Client Setup](#client-setup)
+- [Who Is It For](#who-is-it-for)
+- [Getting Started](#getting-started)
+- [Wrap-Up](#wrap-up)
+- [About This Repository](#about-this-repository)
+
+---
 
 ## Why I Wrote This
 
@@ -14,12 +32,12 @@ Most cheap proxy services sell datacenter IPs shared by hundreds of users — pl
 
 👉 **Sign up here (my referral link — thanks for the support!): <https://resip.net/?r=XUTA5W>**
 
-- Pro plan: 20% off monthly, 30% off quarterly, 40% off yearly
-- Max / Ultra plans: 15% off quarterly, up to 30% off yearly
+| Plan | Discount |
+| --- | --- |
+| Pro | 20% off monthly, 30% off quarterly, 40% off yearly |
+| Max / Ultra | 15% off quarterly, up to 30% off yearly |
 
----
-
-## What is RESIP.NET?
+## What is RESIP.NET
 
 [RESIP.NET](https://resip.net/?r=XUTA5W) is a provider focused on **clean residential IPs** — every IP comes from real US household broadband, not datacenter ranges disguised as "residential".
 
@@ -33,7 +51,7 @@ Key numbers:
 | Max bandwidth | 1 Gbps |
 | ISPs covered | Comcast / AT&T / RCN and other major US residential carriers |
 
-## Why RESIP?
+## Why RESIP
 
 ### 1. Real residential IPs, ISP-grade cleanliness
 
@@ -59,13 +77,11 @@ Native HTTP / HTTPS / SOCKS5 delivery, plus first-class support for mainstream c
 
 ![RESIP.NET plans: Pro / Max / Ultra](images/pricing.png)
 
-- Mix and match by country, ISP carrier, and traffic package
+Mix and match by country, ISP carrier, and traffic package. The entry bar is low — $3.9 gets you a dedicated US residential IP to test the waters, which is very competitive among residential IP products.
 
-The entry bar is low — $3.9 gets you a dedicated US residential IP to test the waters, which is very competitive among residential IP products.
+## Client Setup
 
-## Client Setup (from the actual console)
-
-After ordering, the console provides 4 delivery methods covering pretty much every device and scenario:
+Here are the 4 delivery methods from the actual console, covering pretty much every device and scenario:
 
 | Delivery method | Devices / clients | Notes |
 | --- | --- | --- |
@@ -78,14 +94,16 @@ After ordering, the console provides 4 delivery methods covering pretty much eve
 
 For Clash users it's nearly zero-friction: copy the subscription from the console → import into Clash Verge → pick the node → you now have a fixed US residential IP exit.
 
-## Who Is It For?
+## Who Is It For
 
 - **Heavy AI users**: Claude, ChatGPT and other IP-strict tools — clean residential IPs dramatically reduce captchas and ban risk
 - **TikTok operators**: stable account environment + residential ISP purity lowers abnormal-network detection
 - **Cross-border e-commerce**: independent network identities for Amazon, eBay, Shopify multi-store setups
 - **Multi-account social media**: environment isolation for Facebook, Instagram, X, etc.
 
-## Getting Started (3 steps)
+## Getting Started
+
+Three steps:
 
 1. **Register**: free email sign-up, verified within a minute
 2. **Pick a plan**: choose country, carrier, and traffic; pay via Alipay or crypto
@@ -98,6 +116,28 @@ If shared IPs have been torturing you with captchas, risk controls, and bans, IS
 👉 **My referral link: <https://resip.net/?r=XUTA5W>**
 
 Signing up through this link is the biggest support for me. Thanks! 🙏
+
+## About This Repository
+
+None of the images in this article were hand-captured. They are built as "HTML layout → script render", and both the sources and the output live in this repo — edit the copy, re-run the script, get fresh images.
+
+| Path | Purpose |
+| --- | --- |
+| `README.md` / `README_EN.md` | Chinese and English articles |
+| `images/*.png` | Article infographics, rendered from `src-html/` |
+| `images/*.svg` | Comcast / AT&T / RCN brand icons |
+| `src-html/*.html` | Source files for the three infographics — open them in a browser to preview |
+| `src-html/render.py` | Drives local Chrome / Edge via Playwright and screenshots each page to a 2x-resolution PNG |
+
+Regenerate the images:
+
+```bash
+pip install -r requirements.txt
+playwright install chromium
+python src-html/render.py
+```
+
+The script prefers an installed system Chrome and falls back to Edge automatically.
 
 ---
 

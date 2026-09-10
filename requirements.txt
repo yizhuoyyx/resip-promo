@@ -1,0 +1,10 @@
+# src-html/render.py 依赖
+#
+# 安装：
+#   pip install -r requirements.txt
+#   playwright install chromium
+#
+# 说明：render.py 优先调用系统已安装的 Chrome，找不到时回退到 Edge。
+# 两者都没有时才需要执行上面的 `playwright install chromium` 下载内核。
+
+playwright>=1.45,<2.0
