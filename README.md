@@ -20,7 +20,6 @@
 - [适合谁用](#适合谁用)
 - [上手步骤](#上手步骤)
 - [总结](#总结)
-- [关于本仓库](#关于本仓库)
 
 ---
 
@@ -116,28 +115,6 @@ IP 来自真实 ISP 运营商分配给家庭用户的号段（如 Comcast AS7922
 👉 **我的邀请链接：<https://resip.net/?r=XUTA5W>**
 
 通过这个链接注册就是对我最大的支持，感谢！🙏
-
-## 关于本仓库
-
-正文里所有插图都不是截图拼的，而是「HTML 排版 → 脚本渲染」，源文件和成品一起放在仓库里，改文案后重跑一遍脚本就能出新图。
-
-| 路径 | 说明 |
-| --- | --- |
-| `README.md` / `README_EN.md` | 中英文正文 |
-| `images/*.png` | 文章插图，由 `src-html/` 渲染生成 |
-| `images/*.svg` | Comcast / AT&T / RCN 品牌图标 |
-| `src-html/*.html` | 三张信息图的源文件，浏览器直接打开即可预览 |
-| `src-html/render.py` | 用 Playwright 驱动本机 Chrome / Edge，把 HTML 整页截成 2 倍分辨率 PNG |
-
-重新生成插图：
-
-```bash
-pip install -r requirements.txt
-playwright install chromium
-python src-html/render.py
-```
-
-脚本优先调用系统已安装的 Chrome，找不到时自动回退到 Edge。
 
 ---
 

@@ -20,7 +20,6 @@
 - [Who Is It For](#who-is-it-for)
 - [Getting Started](#getting-started)
 - [Wrap-Up](#wrap-up)
-- [About This Repository](#about-this-repository)
 
 ---
 
@@ -116,28 +115,6 @@ If shared IPs have been torturing you with captchas, risk controls, and bans, IS
 👉 **My referral link: <https://resip.net/?r=XUTA5W>**
 
 Signing up through this link is the biggest support for me. Thanks! 🙏
-
-## About This Repository
-
-None of the images in this article were hand-captured. They are built as "HTML layout → script render", and both the sources and the output live in this repo — edit the copy, re-run the script, get fresh images.
-
-| Path | Purpose |
-| --- | --- |
-| `README.md` / `README_EN.md` | Chinese and English articles |
-| `images/*.png` | Article infographics, rendered from `src-html/` |
-| `images/*.svg` | Comcast / AT&T / RCN brand icons |
-| `src-html/*.html` | Source files for the three infographics — open them in a browser to preview |
-| `src-html/render.py` | Drives local Chrome / Edge via Playwright and screenshots each page to a 2x-resolution PNG |
-
-Regenerate the images:
-
-```bash
-pip install -r requirements.txt
-playwright install chromium
-python src-html/render.py
-```
-
-The script prefers an installed system Chrome and falls back to Edge automatically.
 
 ---
 
